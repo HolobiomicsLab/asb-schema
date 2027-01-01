@@ -54,7 +54,10 @@ and a `ro-crate-metadata.json` that conforms to RO-Crate 1.1.
 
 The released collections are listed in `collections.yaml` in
 [asb-skill-collections](https://github.com/HolobiomicsLab/asb-skill-collections);
-each one is published in its own `asb-skills-<domain>` repository.
+each one is published in its own `asb-skills-<domain>` repository. Their current
+releases can also be queried from an agent, without installing, through a read-only
+MCP service: see the
+[guide of the service](https://github.com/HolobiomicsLab/asb-skill-collections/blob/main/docs/remote-service.md).
 Bridges to ASTRA, RO-Crate, ARA, Harbor and Terminal-Bench, science
 benchmarks and Agent Skills are described in the
 [documentation](https://holobiomicslab.github.io/asb-schema/interop/).
